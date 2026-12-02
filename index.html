@@ -777,6 +777,18 @@ html:not(.onwork) .polefill{opacity:0}
   .silhi{margin-bottom:8px!important}
   .notebook{position:relative;left:auto;top:auto;width:auto;margin:20px 14px 24px;padding:24px 18px 18px 56px;font-size:15px;background-image:linear-gradient(90deg,transparent 40px,rgba(200,67,47,.55) 40px,rgba(200,67,47,.55) 42px,transparent 42px),repeating-linear-gradient(to bottom,transparent 0,transparent 27px,rgba(110,80,45,.25) 27px,rgba(110,80,45,.25) 28px)}
   .notebook .hole{left:12px}
+  /* mobile polish: home photo waist-up, about to bottom, contact paper full */
+  .photo-wrap{overflow:hidden}
+  .photo-wrap img{height:150%;max-height:none;bottom:-52%;transform:translateX(-52%)}
+  #v-about.on{display:flex;flex-direction:column}
+  #v-about .silwrap{margin:auto auto 0;width:min(94vw,440px)}
+  #v-contact.on{display:flex;flex-direction:column}
+  #v-contact .ct-wrap{flex:1;display:flex;flex-direction:column;padding:22px 14px 22px}
+  #v-contact .ct-card{flex:1;display:flex;flex-direction:column;justify-content:center}
+  #v-contact .ct-in{padding:40px 16px}
+  #v-contact .tiles{flex-wrap:nowrap;gap:6px;width:100%;justify-content:space-between}
+  #v-contact .tile .px{width:min(60px,14vw);height:min(60px,14vw)}
+  #v-contact .tile .tn{font-size:12px;padding:3px 5px}
   /* boot / saver */
   .ar{font-size:clamp(34px,10vw,52px);min-height:140px}
   .loadrow{width:78%;font-size:11px}
